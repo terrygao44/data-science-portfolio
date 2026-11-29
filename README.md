@@ -13,6 +13,7 @@ builds into the home page. Images live in `assets/`.
 |---|---|
 | `index.md` | The portfolio page: introduction, technical skills, project showcase |
 | `assets/macau-recovery-index.png` | Main figure from the featured project |
+| `assets/macau-shortfall-contribution.png` | Per-market contribution to the 4.48-million-visitor shortfall |
 | `assets/macau-scale-vs-recovery.png` | Companion figure on market size vs recovery |
 
 ## Featured project

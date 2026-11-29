@@ -57,9 +57,16 @@ still 23% below their pre-pandemic level. The honest summary is that Macau
 recovered volume where it was already dominant, and that depth, not volume, is
 where the gap remains.
 
-A second figure plots market size against recovery, because a percentage on a
-small market and a percentage on a 24.5-million market are not the same kind of
-fact:
+**Where the gap actually comes from.** The chart below plots each market's change
+in arrivals against the running total, so a reader can see how few markets build
+the 4.48-million shortfall — and that Mainland China alone carries most of it.
+This is the figure that makes the 77% claim legible: on the index chart alone,
+Mainland China's 87.7% looks much like Thailand's 88.9% and Malaysia's 88.2%.
+
+![Contribution of each source market to the 4.48-million-visitor shortfall](assets/macau-shortfall-contribution.png)
+
+A third figure plots market size against recovery, because a percentage on a small
+market and a percentage on a 24.5-million market are not the same kind of fact:
 
 ![Market size versus recovery](assets/macau-scale-vs-recovery.png)
 
