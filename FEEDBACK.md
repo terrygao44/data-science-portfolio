@@ -53,6 +53,12 @@ claim of exact reproduction is therefore false for anyone checking it by hand.
 | 1b — missing figure | `02_shortfall_contribution.png` is now the middle figure of the showcase, introduced by a sentence naming the 77% claim as the thing it supports. | `data-science-portfolio` [`e9bb8cb`](https://github.com/terrygao44/data-science-portfolio/commit/e9bb8cb5b3c87fe57caf70391fed7d04c6c1f139) |
 | 2 — rounding | The README now states which values are rounded (76.6% → 77%, 70.1% → 70%, 101.4% → 101%, 77.2% → "23% below"), and the console output labels each rounding as it prints the exact figure. | `data-science-project` [`8fb6719`](https://github.com/terrygao44/data-science-project/commit/8fb67194ab0084538484a97f188f32353fd6431c) |
 
+The site also serves its **own copy** of figure 1 rather than linking the project
+repository, so correcting the chart in `data-science-project` would not by itself
+have changed what a visitor sees. That copy was refreshed separately:
+`data-science-portfolio`
+[`61bd179`](https://github.com/terrygao44/data-science-portfolio/commit/61bd179).
+
 ## Where I did not take the advice, and why
 
 The reviewer offered two options for the callout — move it to the top-right
